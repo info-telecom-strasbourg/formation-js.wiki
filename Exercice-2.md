@@ -99,7 +99,7 @@ Vous aurez besoin d'un compte sur le site d'openweathermap pour récupérer une 
 > - La ville dans l'élément ayant l'id `city`
 > - La température dans l'élément ayant l'id `temp`
 > - La température ressentie dans l'élément ayant l'id `feel`
-> - L'icône météo dans l'élément ayant l'id `icon` (**indication :** modifier les attributs `src` et `alt` de l'élément)
+> - L'icône météo dans l'élément ayant l'id `icon` (**indication :** modifier les attributs `src` et `alt` de l'élément et utiliser `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png` pour la source)
 > - La description de la météo dans l'élément ayant l'id `desc`
 > - L'humidité dans l'élément ayant l'id `humidity`
 > - La vitesse du vent dans l'élément ayant l'id `wind`
