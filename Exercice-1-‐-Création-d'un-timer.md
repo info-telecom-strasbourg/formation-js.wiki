@@ -1,5 +1,3 @@
-Exercice 1 - Création d'un timer
-
 # Introduction
 
 Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque seconde. Vous allez aussi ajouter des boutons pour démarrer, mettre en pause et remettre à zéro le timer.
@@ -149,7 +147,7 @@ Actuellement, lorsque l'on clique sur les boutons, rien ne se passe. Il faut don
 
 Pour mettre à jour le timer, il faut utiliser une fonction qui s'exécute en boucle lorsque `isPlaying` est à `true` à chaque seconde.
 
-## Création d'un interval
+## Création d'un intervalle
 > [!TIP]
 >
 > Pour exécuter une fonction en boucle, on utilise la méthode `setInterval` :
@@ -186,7 +184,12 @@ Pour mettre à jour le timer, il faut utiliser une fonction qui s'exécute en bo
 > ```
 
 > [!IMPORTANT]
-> Créez une fonction qui incrémente le timer de 1 à chaque intervalle et affiche la nouvelle valeur dans la console. Cette fonction doit s'exécuter seulement si `isPlaying` est à `true`.
+> **Créez une fonction qui incrémente le timer de 1 à chaque seconde et affiche la nouvelle valeur dans la console.**
+> Pour cela : 
+>
+> - Ajouter une variable globale `interval` initialisée à `null`
+> - Dans l'événement associé à `playButton`, créez un intervalle
+> - Dans les événements associés à `pauseButton` et `resetButton`, supprimez cet intervalle
 
 # Affichage du timer
 
@@ -205,7 +208,7 @@ Pour afficher le timer dans la page, il faut modifier le contenu de l'élément 
 > On peut aussi utiliser la propriété `innerHTML` qui permet directement d'injecter du code HTML dans l'élément.
 
 > [!IMPORTANT]
-> **Modifiez le contenu de l'élément `span` à chaque intervalle pour afficher la valeur du timer. **
+> **Modifiez le contenu de l'élément `span` à chaque intervalle pour afficher la valeur du timer.**
 >
 > Vous pouvez utiliser la fonction suivante :
 > ```javascript
@@ -222,6 +225,28 @@ Pour afficher le timer dans la page, il faut modifier le contenu de l'élément 
 
 > [!CAUTION]
 > **Ne pas oublier de modifier la fonction associée au bouton reset pour remettre le contenu de l'élément `span` à `0`.**
+
+# Résolution de certains bugs
+
+Actuellement, si l'on clique plusieurs fois sur le bouton play, plusieurs intervalles se lancent en parallèle et le compteur ne fonctionne plus.
+
+## Ajout d'une protection
+> [!IMPORTANT]
+> Avant de créer l'intervalle, vérifiez si le timer est déjà en train de tourner
+
+## Désactivation des boutons
+
+> [!NOTE]
+> Il est possible de désactiver les boutons en utilisant la propriété `disabled`
+>
+> **Exemple :**
+>
+> ```javascript
+> button.disabled = true;
+> ```
+
+> [!IMPORTANT]
+> Créez une fonction `updateButtons` qui est appelée à chaque click sur un bouton et qui désactive le bouton play si le timer tourne et désactive le bouton pause si le timer ne tourne pas.
 
 # Bonus : Refaire le code en programmation orientée objet
 
