@@ -107,7 +107,7 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > [!TIP]
 >
 > - Ces variables sont globales car elles sont utilisées dans plusieures fonctions. Elles doivent donc être déclarées en dehors de toute fonction et au début du code.
-> - On utilise `let` pour déclarer `counter` et `isPlaying` car leur valeur va changer au cours du temps.
+> - On utilise `let` pour déclarer `timerValue` et `isPlaying` car leur valeur va changer au cours du temps.
 
 ## Ajout d'événements sur les boutons
 
@@ -141,7 +141,7 @@ Actuellement, lorsque l'on clique sur les boutons, rien ne se passe. Il faut don
 >
 > - Lorsque l'on clique sur le bouton play, la variable `isPlaying` doit passer à `true`
 > - Lorsque l'on clique sur le bouton pause, la variable `isPlaying` doit passer à `false`
-> - Lorsque l'on clique sur le bouton reset, la variable `counter` doit passer à `0` et la variable `isPlaying` doit passer à `false`
+> - Lorsque l'on clique sur le bouton reset, la variable `timerValue` doit passer à `0` et la variable `isPlaying` doit passer à `false`
 
 ## Mise à jour du timer
 
