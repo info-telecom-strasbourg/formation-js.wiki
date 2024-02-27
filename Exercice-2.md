@@ -116,5 +116,5 @@ Vous aurez besoin d'un compte sur le site d'openweathermap pour récupérer une 
 > Pour permettre à l'utilisateur de choisir une ville, vous allez devoir utiliser la balise `select` de HTML et l'événement `change` de Javascript.
 
 > [!IMPORTANT]
-> Créez un élément `select` dans le DOM pour permettre à l'utilisateur de choisir une ville. Vous pouvez choisir les villes suivantes : Paris, Londres, New York, Tokyo, Sydney, Rio de Janeiro, Le Cap, Moscou, Pékin, New Delhi.
+> Créez un élément `select` dans le DOM pour permettre à l'utilisateur de choisir une ville. Vous pouvez choisir les villes suivantes : Paris, Londres, Tokyo, Sydney. Vous pouvez utiliser l'id `city-select` pour avoir directement le style sur votre selecteur.
 > Une fois la ville sélectionnée, faites une requête à l'API pour récupérer les données de la ville sélectionnée.
