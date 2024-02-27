@@ -149,6 +149,7 @@ Actuellement, lorsque l'on clique sur les boutons, rien ne se passe. Il faut don
 
 Pour mettre à jour le timer, il faut utiliser une fonction qui s'exécute en boucle lorsque `isPlaying` est à `true` à chaque seconde.
 
+## Création d'un interval
 > [!TIP]
 >
 > Pour exécuter une fonction en boucle, on utilise la méthode `setInterval` :
@@ -172,6 +173,17 @@ Pour mettre à jour le timer, il faut utiliser une fonction qui s'exécute en bo
 >   }
 >   setInterval(myFunction, 1000);
 >   ```
+
+## Fin de l'intervalle
+> [!TIP]
+> Pour mettre fin à un intervalle, on utilise la fonciton `clearInterval` :
+> ```javascript
+> const interval = setInterval(() => {
+>   // Code à exécuter à chaque intervalle
+> }, 1000);
+>
+> clearInterval(interval);
+> ```
 
 > [!IMPORTANT]
 > Créez une fonction qui incrémente le timer de 1 à chaque intervalle et affiche la nouvelle valeur dans la console. Cette fonction doit s'exécuter seulement si `isPlaying` est à `true`.
