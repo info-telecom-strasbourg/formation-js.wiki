@@ -106,7 +106,7 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > - `let timerValue = 0`: Stocke la valeur du timer
 > - `let isPlaying = false`: Permet de savoir si le timer est en train de tourner ou non
 
-> [!TIP]
+> [!NOTE]
 >
 > - Ces variables sont globales car elles sont utilisées dans plusieures fonctions. Elles doivent donc être déclarées en dehors de toute fonction et au début du code.
 > - On utilise `let` pour déclarer `timerValue` et `isPlaying` car leur valeur va changer au cours du temps.
