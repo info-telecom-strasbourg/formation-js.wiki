@@ -104,6 +104,8 @@ Vous aurez besoin d'un compte sur le site d'openweathermap pour récupérer une 
 > - L'humidité dans l'élément ayant l'id `humidity`
 > - La vitesse du vent dans l'élément ayant l'id `wind`
 > - La pression atmosphérique dans l'élément ayant l'id `pressure`
+>
+> Pour l'humidité, la vitesse du vent et la pression, vous devez utiliser le format suivant : `Humidité : <span>${valeur_humidite}</span>`
 
 # Gestion des erreurs
 
