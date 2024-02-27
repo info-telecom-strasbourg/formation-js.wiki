@@ -7,9 +7,10 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > [!NOTE]
 > Le code HTML et CSS est déjà écrit pour vous. Vous allez devoir écrire le code Javascript pour faire fonctionner le tier.
 
+# Quelques bases en Javascript
+
+## Associer un fichier Javascript à une page HTML
 > [!TIP]
->
-> ## Associer un fichier Javascript à une page HTML
 >
 > Pour écrire du code Javascript dans une page HTML, il faut utiliser la balise `<script>`.
 >
@@ -20,10 +21,8 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > [!IMPORTANT]
 > Créez un fichier `script.js` et liez le au fichier `index.html`
 
-# Quelques bases en Javascript
-
+## Déclaration de variables
 > [!TIP]
-> ## Déclaration de variables
 >
 > Pour déclarer une variable en Javascript, on utilise le mot-clé `let` ou `const` suivi du nom de la variable.
 >
@@ -34,13 +33,16 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > const b = 2;
 > ```
 >
-> ## Affichage dans la console
+
+## Affichage dans la console
+> [!TIP]
 >
 > Pour afficher un message dans la console, on utilise la fonction `console.log`.
 >
 > Pour voir la console, il faut ouvrir les outils de développement du navigateur (F12) et aller dans l'onglet "Console".
 >
-> ## Déclaration de fonctions
+## Déclaration de fonctions
+> [!TIP]
 >
 > Pour déclarer une fonction en Javascript, on utilise le mot-clé `function` suivi du nom de la fonction.
 >
