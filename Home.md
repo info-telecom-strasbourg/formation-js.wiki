@@ -6,7 +6,9 @@ Dans cet exercice, vous allez créer un compteur qui s'incrémente de 1 à chaqu
 
 Le code HTML et CSS est déjà écrit pour vous. Vous allez devoir écrire le code Javascript pour faire fonctionner le compteur.
 
-> ### Méthode
+> [!TIP]
+>
+> ### Associer un fichier Javascript à une page HTML
 >
 > Pour associer un fichier Javascript à une page HTML, il faut utiliser la balise `<script>`.
 >
@@ -14,8 +16,9 @@ Le code HTML et CSS est déjà écrit pour vous. Vous allez devoir écrire le co
 >
 > **Attention** : le balise script doit s’exécuter après le chargement de la page. Il est donc de coutume de la placer en fin de `<body>`. Si vous voulez tout de même la placer dans le `<head>`, vous pouvez utiliser l'attribut `defer` pour que le script s’exécute après le chargement de la page.
 
-## Opérations de base en Javascript
+## Quelques bases en Javascript
 
+> [!TIP]
 > ### Déclaration de variables
 >
 > Pour déclarer une variable en Javascript, on utilise le mot-clé `let` ou `const` suivi du nom de la variable.
