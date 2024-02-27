@@ -1,6 +1,6 @@
-# Exercice 1 - Création d'un timer
+Exercice 1 - Création d'un timer
 
-## Introduction
+# Introduction
 
 Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque seconde. Vous allez aussi ajouter des boutons pour démarrer, mettre en pause et remettre à zéro le timer.
 
@@ -9,7 +9,7 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 
 > [!TIP]
 >
-> ### Associer un fichier Javascript à une page HTML
+> ## Associer un fichier Javascript à une page HTML
 >
 > Pour écrire du code Javascript dans une page HTML, il faut utiliser la balise `<script>`.
 >
@@ -20,10 +20,10 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > [!IMPORTANT]
 > Créez un fichier `script.js` et liez le au fichier `index.html`
 
-## Quelques bases en Javascript
+# Quelques bases en Javascript
 
 > [!TIP]
-> ### Déclaration de variables
+> ## Déclaration de variables
 >
 > Pour déclarer une variable en Javascript, on utilise le mot-clé `let` ou `const` suivi du nom de la variable.
 >
@@ -34,13 +34,13 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > const b = 2;
 > ```
 >
-> ### Affichage dans la console
+> ## Affichage dans la console
 >
 > Pour afficher un message dans la console, on utilise la fonction `console.log`.
 >
 > Pour voir la console, il faut ouvrir les outils de développement du navigateur (F12) et aller dans l'onglet "Console".
 >
-> ### Déclaration de fonctions
+> ## Déclaration de fonctions
 >
 > Pour déclarer une fonction en Javascript, on utilise le mot-clé `function` suivi du nom de la fonction.
 >
@@ -65,7 +65,7 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > [!IMPORTANT]
 > Essayez d'afficher dans la console "Hello World" pour voir si vous avez bien lié votre fichier Javascript au code HTML.
 
-## Récupérer les éléments du DOM
+# Récupérer les éléments du DOM
 
 > [!NOTE]
 > Le DOM (Document Object Model) est une API qui représente et intéragit avec les documents HTML. Elle permet notamment d'interagir avec les différents éléments du code HTML.
@@ -96,7 +96,7 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > 
 > Une fois ces variables récupérées, affichez-les dans la console pour vérifier qu'elles ont la bonne valeur.
 
-## Création des variables globales
+# Création des variables globales
 
 > [!IMPORTANT]
 > Créez les variables globales suivantes :
@@ -109,7 +109,7 @@ Dans cet exercice, vous allez créer un timer qui s'incrémente de 1 à chaque s
 > - Ces variables sont globales car elles sont utilisées dans plusieures fonctions. Elles doivent donc être déclarées en dehors de toute fonction et au début du code.
 > - On utilise `let` pour déclarer `timerValue` et `isPlaying` car leur valeur va changer au cours du temps.
 
-## Ajout d'événements sur les boutons
+# Ajout d'événements sur les boutons
 
 Actuellement, lorsque l'on clique sur les boutons, rien ne se passe. Il faut donc ajouter des événements pour que le timer se mette à jour.
 
@@ -143,7 +143,7 @@ Actuellement, lorsque l'on clique sur les boutons, rien ne se passe. Il faut don
 > - Lorsque l'on clique sur le bouton pause, la variable `isPlaying` doit passer à `false`
 > - Lorsque l'on clique sur le bouton reset, la variable `timerValue` doit passer à `0` et la variable `isPlaying` doit passer à `false`
 
-## Mise à jour du timer
+# Mise à jour du timer
 
 Pour mettre à jour le timer, il faut utiliser une fonction qui s'exécute en boucle lorsque `isPlaying` est à `true` à chaque seconde.
 
@@ -174,7 +174,7 @@ Pour mettre à jour le timer, il faut utiliser une fonction qui s'exécute en bo
 > [!IMPORTANT]
 > Créez une fonction qui incrémente le timer de 1 à chaque intervalle et affiche la nouvelle valeur dans la console. Cette fonction doit s'exécuter seulement si `isPlaying` est à `true`.
 
-## Affichage du timer
+# Affichage du timer
 
 Pour afficher le timer dans la page, il faut modifier le contenu de l'élément `span` à chaque intervalle.
 
@@ -209,12 +209,12 @@ Pour afficher le timer dans la page, il faut modifier le contenu de l'élément 
 > [!CAUTION]
 > **Ne pas oublier de modifier la fonction associée au bouton reset pour remettre le contenu de l'élément `span` à `0`.**
 
-## Bonus : Refaire le code en programmation orientée objet
+# Bonus : Refaire le code en programmation orientée objet
 
 Pour aller plus loin, vous pouvez essayer de refaire le code en utilisant la programmation orientée objet. Pour cela, vous pouvez créer une classe `Timer` qui contient toutes les variables et les fonctions nécessaires pour le timer.
 
 > [!TIP]
-> ### Créer une classe
+> ## Créer une classe
 >
 > Pour créer une classe, on utilise le mot-clé `class` suivi du nom de la classe :
 >
@@ -224,7 +224,7 @@ Pour aller plus loin, vous pouvez essayer de refaire le code en utilisant la pro
 > }
 > ```
 >
-> ### Créer un constructeur
+> ## Créer un constructeur
 >
 > Pour initialiser les variables de la classe, on utilise un constructeur :
 >
@@ -236,7 +236,7 @@ Pour aller plus loin, vous pouvez essayer de refaire le code en utilisant la pro
 > }
 > ```
 >
-> ### Créer des méthodes
+> ## Créer des méthodes
 >
 > Pour créer des méthodes, on utilise le mot-clé `function` suivi du nom de la méthode :
 >
